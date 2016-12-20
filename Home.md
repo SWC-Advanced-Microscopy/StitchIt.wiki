@@ -1,3 +1,3 @@
 Welcome to the StitchIt wiki!
 
-Here will soon appear detailed use instructions
+Click the links on the side-bar.
