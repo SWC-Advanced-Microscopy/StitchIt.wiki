@@ -1,0 +1,1 @@
+This page describes the install process in more detail.
