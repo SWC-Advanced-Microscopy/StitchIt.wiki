@@ -71,6 +71,8 @@ Each experiment is stitched using one objective.
 You can do this by defining `micsPerPixelRows` and `micsPerPixelCols` and setting `usemeasured` to `0`. 
 (This was one of the crappy trial and error bits). 
 
+- Use the chess-board stitching option in `stitchSection` to stitch a single section, check the alignment of your tiles, and tweak the microns per pixel values until the overlap looks as good as possible. 
+
 
 ### Setting up syncAndCrunch
 `syncAndCrunch` is the tool used to process data during acquisition, show progress on the web, and initiate stitching when acquisition is completed. 
