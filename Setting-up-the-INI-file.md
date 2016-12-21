@@ -48,7 +48,8 @@ We defined the number of microns per pixel with respect to 1664 x 1664 images.
 *StitchIt* automatically extrapolates the image scale to other image sizes (e.g. 832 by 832 pixels) so just do all of your measurements at 1664 by 1664.
 - For each objective and scan range you will use, measure the number of microns per pixel. 
 You will end up with a bunch of sections like this:
-`
+
+```
 [Nikon16x_2_2]
 micsPerPixelMeasured=0.480
 micsPerPixelRows=0.474
@@ -58,7 +59,7 @@ micsPerPixelCols=0.459
 micsPerPixelMeasured=0.650
 micsPerPixelRows=0.650
 micsPerPixelCols=0.650
-`
+```
 - Define one or more names for your objectives using `objectiveName` under the `[experiment]` section. 
 In the example INI file you will see there are two objectives, one of which is defined at two different scan amplitudes (zooms). 
 Comment out the unused objectives. 
