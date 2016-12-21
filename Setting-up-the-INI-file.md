@@ -67,7 +67,7 @@ Each experiment is stitched using one objective.
 - For each objective you will need to specify the number of microns per pixel. You can likely use the existing values, but these might need tweaking.  
 
 - Your pixels should be square, but you might get better stitching accuracy by specifying slightly different values in X and Y. 
-You can do this by defining `micsPerPixelRows` and `micsPerPixelCols` and setting `usemeasured` to \texttt{0}. 
+You can do this by defining `micsPerPixelRows` and `micsPerPixelCols` and setting `usemeasured` to `0`. 
 (This was one of the crappy trial and error bits). 
 
 
