@@ -1,0 +1,30 @@
+# How do I interact with the INI file?
+- To see which INI file is being used: `which('stitchitConf.ini')`
+- Return the INI file as a MATLAB structure: `myINI=readStitchItINI`
+- Print all keys to screen (includes duplicate keys): `stitchItINIkeys`
+- Make a local INI file in the current directory: `makeLocalStitchItConf`
+- To edit the INI file from the command line you can do: `StitchItSetConfigValue('doPhaseCorrection',1)` and you can confirm it worked by doing: `showStitchItConf` and checking that the value is now 1
+
+
+
+# How do I stitch sub-sets of the data?
+Example:
+```matlab
+>> cd /mnt/myLocalTVdata/mySample
+
+%Stitch all data from channel 1:
+stitchSection([],1) 
+
+%Stitch physical section 34, optical section 3 from chan 1:
+stitchSection([34,3],1) 
+
+%Stitch all from channel 2 and save original size and 25% size:
+stitchSection([],2,[25,100]) 
+```
+
+# How do I load individual tiles?
+Once the `generateTileIndex` function has been run, you can load any raw data tile using 
+the `tileLoad` function. This function can also be used to load all tiles from one optical section.
+See `help tileLoad`
+
+
