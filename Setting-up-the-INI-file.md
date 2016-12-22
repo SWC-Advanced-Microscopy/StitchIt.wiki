@@ -65,19 +65,22 @@ In the example INI file you will see there are two objectives, one of which is d
 Comment out the unused objectives. 
 Each experiment is stitched using one objective. 
 
-- For each objective you will need to specify the number of microns per pixel. You can likely use the existing values, but these might need tweaking.  
+- For each objective you will need to specify the number of microns per pixel using the `micsPerPixelMeasured` variable. 
 
-- Your pixels should be square, but you might get better stitching accuracy by specifying slightly different values in X and Y. 
-You can do this by defining `micsPerPixelRows` and `micsPerPixelCols` and setting `usemeasured` to `0`. 
-(This was one of the crappy trial and error bits). 
+- The pixels really should be square, but you might get better stitching accuracy by specifying *slightly* different values in X and Y. You can do this by defining `micsPerPixelRows` and `micsPerPixelCols` and setting `usemeasured` to `0`. 
 
 - Use the chess-board stitching option in `stitchSection` to stitch a single section, check the alignment of your tiles, and tweak the microns per pixel values until the overlap looks as good as possible. 
 
 
 ### Setting up syncAndCrunch
-`syncAndCrunch` is the tool used to process data during acquisition, show progress on the web, and initiate stitching when acquisition is completed. 
-The settings for `syncAndCrunch` are at the bottom of the INI file. 
-These will allow you to determine if an image should be sent to the web, to which server to send the image, 
-whether notification messages should be sent to Slack and which Slack hook is to be used for these messages. 
-To send images to the web you will need a webserver to which you can passwordless connection via shared keys. 
-If you don't set up shared keys, the analysis will stall and ask for webserver's password when it attempts to upload the images
+`syncAndCrunch` is a useful tool that does the following:
+- Pre-process data during acquisition: calculates average tiles and builds an index of where the tiles fit in the final volume.
+- Generate a stitched preview of the last completed section and send this to the web. 
+- Initiate stitching when acquisition is completed. 
+- Send a Slack notification when the sample is complete or if an error is encountered. The messaging system is modular, so you could send messages via a different protocol of your choice. 
+
+The settings for `syncAndCrunch` are at the bottom of the INI file and are fairly self explanatory. 
+The key things are:
+- To send images to the web you will need a webserver to which you can make passwordless connection via [shared keys](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2). 
+If you don't set up shared keys, the analysis will stall when it attempts to upload images to the web. 
+- If you wish to set up Slack notifications you will need to install [Slack MATLAB](https://github.com/DylanMuir/SlackMatlab) and create a Slack hook as described on that project's ReadMe page. 
