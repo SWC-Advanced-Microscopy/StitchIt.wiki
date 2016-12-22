@@ -1,4 +1,16 @@
-This page describes the process of using Git to clone the *StitchIt* repository and then installing in MATLAB.
+## Before you start
+
+You will need a relatively powerful desktop machine. 
+The pipeline is mainly IO-bound and won't need ridiculous quantities of RAM or unusual numbers of cores.
+The following will work just fine:
+- **CPU**: i7-3930K, i7-5960X, or i7-4820 or similar.
+- **RAM**: 32 GB is sufficient for 1 micron per pixel data sets and 64 GB will be adequate for 0.5 micron per pixel sets. These numbers are generous and assume 200 tiles per plane.
+- **Storage**: We run with 4 disk platter software (btrfs) RAID. SSDs are *not* necessary and aren't cost effective for these large data sets.
+
+We have had good results running with Ubuntu 14.04 and 16.04. 
+The pipeline has not been tested on Windows and likely won't run on it without modification. 
+You will need MATLAB R2015a or later, with the the statistics, parallel computing, and image processing toolboxes.
+
 
 ## Cloning the repository
 The first thing you need to do is get *StitchIt*'s code onto you machine. On the project's [main page](https://github.com/BaselLaserMouse/StitchIt) is a green button near the top right of the screen that says "Clone or download". From here you can download a zip file containing *StitchIt* or, much better, clone *StitchIt* using Git. If you plan on seriously using *StitchIt* you should **definitely** clone it with Git. *StitchIt* receives regular updates and Git makes it easy to keep track of these and stay up to date. To clone and stay up to date with Git do the following:
