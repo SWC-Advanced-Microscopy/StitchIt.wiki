@@ -32,7 +32,7 @@ Doing this has the **advantage** that if a future release of *StitchIt* has a di
 
 ## Installing dependencies
 
-In the same manner as for *StitchIt*, clone and add to your path [YAML MATLAB](https://github.com/raacampbell/yamlmatlab) and, optionally, [Slack MATLAB](http://www.mathworks.com/matlabcentral/fileexchange/48508-slackmatlab) if you wish to send Slack progress messages during data acquisition. 
+In the same manner as for *StitchIt*, clone and add to your path [YAML MATLAB](https://github.com/raacampbell/yamlmatlab) and, optionally, [Slack MATLAB](https://github.com/DylanMuir/SlackMatlab) if you wish to send Slack progress messages during data acquisition. 
 Note that neither of these projects has a `code` directory. 
 In the `pathtool` GUI just add the single project directory and don't add subfolders. 
 If you add subfolders MATLAB will add the hidden `.git` directory and all its many subfolders.    
