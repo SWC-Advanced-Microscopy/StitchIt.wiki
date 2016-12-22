@@ -83,4 +83,5 @@ The settings for `syncAndCrunch` are at the bottom of the INI file and are fairl
 The key things are:
 - To send images to the web you will need a webserver to which you can make passwordless connection via [shared keys](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2). 
 If you don't set up shared keys, the analysis will stall when it attempts to upload images to the web. 
+- If you wish, you may use the HTML and JavaScript files in the repository to produce an attractive image on the website (see the ```html``` directory).
 - If you wish to set up Slack notifications you will need to install [Slack MATLAB](https://github.com/DylanMuir/SlackMatlab) and create a Slack hook as described on that project's ReadMe page. 
