@@ -40,7 +40,7 @@ If you are using a TissueCyte system, you will need to [measure the number of mi
 For other systems, we assume the image meta-data will contain the correct value.
 So for the TissueCyte only you will be editing the `[experiment]`, `[micsPerPixel]`, and the objective sections.
 Unfortunately, the implementation of the image resolution for the TissueVision is a bit of a horrible hack as it was done by trial and error and not updated. 
-Hopefully it will be cleaned up at some point. 
+Hopefully it will be cleaned up at some point ([Issue #18](https://github.com/BaselLaserMouse/StitchIt/issues/18)). 
 In the mean time, do the following:
 
 - Make all microns per pixel measures using the image size defined by `numPix` in your INI file.
