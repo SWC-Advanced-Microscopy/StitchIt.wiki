@@ -1,4 +1,4 @@
-Contributions to StitchIt are welcome. 
+Contributions to `StitchIt` are welcome. 
 
 * Ideally you should fork the repository and send contributions as a pull request. 
 StitchIt tends to be updated regularly, so keep your fork up to date or it won't be possible to merge it.
