@@ -18,6 +18,11 @@ The key principle of *StitchIt* is that the raw data are left untouched but are 
 * The `tileLoad` function can be used to load individual tiles or all tiles from a single optical plane. 
 * `stitchSection` uses `tileLoad` to load an optical plane into RAM then it assembles that optical plane into a stitched section. This is saved to a directory called `stitchedImages_100/chanN`. (The "_100" indicates full-sized, 100%, images). 
 
+### Adding new variables to the INI file
+The INI file reader, `readStitchItINI`, reads both the user's INI file and the default INI file that comes with *StitchIt*. If you wish to add a new variable then all existing INI files out in the wild won't have this variable. To get around this problem, all you have to do is define your new variable in the default INI file `stitchitConf_DEFAULT.ini` and set it to a sensible value. e.g. If you new variable is used to enable/disable adding a smiley face on top of each stitched section, then obviously set this behavior to be disabled since most people won't want this. You can then add this variable to your own personal INI file and enable it. 
+
+
+
 
 ### Stub functions and working with different microscopes
 *StitchIt* is designed to be able to cope with different microscope systems. 
