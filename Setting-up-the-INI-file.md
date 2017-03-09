@@ -85,3 +85,4 @@ The key things are:
 If you don't set up shared keys, the analysis will stall when it attempts to upload images to the web. 
 - If you wish, you may use the HTML and JavaScript files in the repository to produce an attractive image on the website (see the ```html``` directory).
 - If you wish to set up Slack notifications you will need to install [Slack MATLAB](https://github.com/DylanMuir/SlackMatlab) and create a Slack hook as described on that project's ReadMe page. 
+- You can edit `postAcqFun` to run any arbitrary function once `syncAndCrunch` is complete. 
