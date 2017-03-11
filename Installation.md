@@ -5,10 +5,11 @@ The pipeline is mainly IO-bound and won't need ridiculous quantities of RAM or u
 The following will work just fine:
 - **CPU**: i7-3930K, i7-5960X, or i7-4820 or similar.
 - **RAM**: 32 GB is sufficient for 1 micron per pixel data sets and 64 GB will be adequate for 0.5 micron per pixel sets. These numbers are generous and assume 200 tiles per plane.
-- **Storage**: We run with 4 disk platter software (btrfs) RAID. SSDs are *not* necessary and aren't cost effective for these large data sets.
+- **Storage**: We run with four platter drives using btrfs (software) RAID. 
+SSDs are *not* necessary and aren't cost effective for these large data sets.
 
 We have had good results running with Ubuntu 14.04 and 16.04. 
-The pipeline has not been tested on Windows and likely won't run on it without modification. 
+Some aspects of the pipeline do not currently run on Windows.
 You will need MATLAB R2015a or later, with the the statistics, parallel computing, and image processing toolboxes.
 
 
@@ -32,21 +33,34 @@ The easiest way of installing *StitchIt* in MATLAB is to add it to [the MATLAB p
 - Hit "Save". This will update a file called `pathdef.m` that contains the list of directories you see in the GUI.
 
 A common problem is that MATLAB complains you don't have write access to save the `pathdef.m` file. 
-This happens because by default you are editing and then attempting to save the `pathdef.m` file in the MATLAB install directory. 
+This happens because by default you are attempting to save the `pathdef.m` file in the MATLAB install directory. 
 A solution to this problem is [outlined here](https://www.mathworks.com/matlabcentral/answers/101765-why-am-i-unable-to-save-my-matlab-path-using-matlab-7-9-r2009b). 
 Basically, the answer is to to tell the GUI to save the file in your [startup folder](https://www.mathworks.com/help/matlab/matlab_env/matlab-startup-folder.html). 
 Typing `userpath` will report which the startup folder is. You save the `pathdef.m` file in there. 
 
-Note that an alternative approach is to create a file called `startup.m` in your startup folder. 
+A better approach than the above is to create a file called `startup.m` in your startup folder. 
 This file will be run every time MATLAB starts. 
 In the `startup.m` file you can use the [genpath](https://www.mathworks.com/help/matlab/ref/genpath.html) and [addpath](https://www.mathworks.com/help/matlab/ref/addpath.html) commands to add directories to the path. 
-Doing this has the **advantage** that if a future release of *StitchIt* has a different path (i.e. a directory is added or removed) then this will be automatically dealt with when `startup.m` runs. 
+Doing this has the **advantage** that if a future release of *StitchIt* has a different path (i.e. a directory is added or removed) then this will be automatically dealt with when `startup.m` runs. For example your `startup.m` file could look like this:
+
+```
+function startup
+ stitchit=genpath('~/work/Anatomy/StitchIt/code');
+ araTools=genpath('~/work/Anatomy/code/ARA_tools/code');
+
+ addpath(...
+    stitchit,...
+    araTools,...
+    '~/work/Anatomy/code/AllenBrainAPI/',...
+    '~/work/Matlab_Scripts/yamlmatlab',...
+    '~/work/Matlab_Scripts/MelastiX/code',...
+    '~/work/Matlab_Scripts/SlackMatlab');
+```
 
 ## Installing dependencies
-
 In the same manner as for *StitchIt*, clone and add to your path [YAML MATLAB](https://github.com/raacampbell/yamlmatlab) and, optionally, [Slack MATLAB](https://github.com/DylanMuir/SlackMatlab) if you wish to send Slack progress messages during data acquisition. 
 Note that neither of these projects has a `code` directory. 
-In the `pathtool` GUI just add the single project directory and don't add subfolders. 
+In the `pathtool` GUI just add the single project directory and don't add subfolders (as shown above). 
 If you add subfolders MATLAB will add the hidden `.git` directory and all its many subfolders.    
 
 ## Problems?
