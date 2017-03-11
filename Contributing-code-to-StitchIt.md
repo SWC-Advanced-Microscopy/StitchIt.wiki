@@ -16,6 +16,6 @@ Non-trivial changes therefore are made in the dev branch as follows:
 * Merge the master branch into dev and check out dev.  
 * Commit changes to dev. 
 * Test.
-* List changes in the changelog (this step is new). Assume the changelog will be read by users.
+* List changes in the changelog. Assume the changelog will be read by users.
 * Merge dev back into master **with a merge-commit** to keep things neat in the master branch. 
 
