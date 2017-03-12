@@ -6,7 +6,7 @@ The following will work just fine:
 - **CPU**: i7-3930K, i7-5960X, or i7-4820 or similar.
 - **RAM**: 32 GB is sufficient for 1 micron per pixel data sets and 64 GB will be adequate for 0.5 micron per pixel sets. These numbers are generous and assume 200 tiles per plane.
 - **Storage**: We run with four platter drives using btrfs (software) RAID. 
-SSDs are *not* necessary and aren't cost effective for these large data sets.
+SSDs are expensive and *not* necessary since stitching will be an order of magnitude faster than acquisition with the above setup.
 
 We have had good results running with Ubuntu 14.04 and 16.04. 
 Some aspects of the pipeline do not currently run on Windows.
