@@ -23,27 +23,32 @@ Even with perfect tile placement, there will be huge artifacts at tile edges and
 By default we correct for uneven illumination by dividing out the average tile. 
 This is done on optical section, channel, and tile row specific basis, since the average images look different if divided up in this way. 
 If average images have been calculated then illumination correction is performed automatically during tile loading.
-Even following illumination correction, tile edges remain apparent. 
-Cleaning up the tile edges is possible in various ways.
+Even following illumination correction, tile edges remain apparent:
+<img src="https://github.com/BaselLaserMouse/StitchIt/wiki/images/illumination_correction.jpg" /> 
 
-One option is graded **blending** of the overlapping tile borders to create a smoother join.  
-In the literature this is commonly known as ‘feathering.’ 
+Cleaning up the tile edges is possible in various ways.
+One option is graded **blending** (or "feathering") of the overlapping tile borders to create a smoother join.  
 Whilst this option is easy to do, we have not found it produces great results. 
 One reason for this is that tiles are never perfectly aligned and so averaging the overlapping areas produces
 blurring. 
 The second option is a substantially more elaborate family of approaches known
-as **gradient-domain stitching**. 
+as [gradient-domain image processing](https://en.wikipedia.org/wiki/Gradient-domain_image_processing). 
 These techniques seek to minimise intensity changes across tile borders by making more global changes to intensi
 ty gradients across the image.
 As a by-product this often also corrects for exposure differences between adjacent tiles.
-*StitchIt* uses a published implementation by calling the compiled binaries from MATLAB with the
+*StitchIt* uses a [published implementation](https://www.ncbi.nlm.nih.gov/pubmed/16579382) by [calling the external](https://github.com/mkazhdan/DMG) binaries from MATLAB with the
 `applyGIST2section` and `applyGIST2section_BATCH` commands. 
-The results are usually very effective but the algorithm is relatively time consuming.
-The GIST algorithm will need to be run on a machine with many cores if it is to complete in a reasonable time.  Although the algorithm is multi-threaded, it doesn’t seem to speed up a great deal as more threads are added. 
-On an 8 core i7, the best way to get speed is run each image on perhaps 2 to 4 cores and run about 12 images
-simultaneously. 
-You will end up running about 100 threads this way, which seems crazy but it works. 
-Unfortunately, the implementation of the algorithm does have a tendency to hang from time to time.
-`applyGIST2section_BATCH` attempts to catch these occurrences, kill processes associated with a stalled section and restart them. As of this writing, this approach works well but isn’t perfect. 
-Please check, therefore, whether all sections have been produced before conducting further analyses. 
-You can re-run `applyGIST2section_BATCH` with the overwrite flag disabled in order to generate any images that were missed the first time.
+The results are usually very effective:
+<img src="https://github.com/BaselLaserMouse/StitchIt/wiki/images/gist.jpg" /> 
+
+## The caveats
+If it looks so great, why isn't the gradient-domain approach integrated into the main pipeline?
+There are a few reasons:
+
+* The algorithm is relatively time consuming.
+* Compiling the binaries can sometimes be a pain.
+* The implementation of the algorithm sometimes hangs and needs to be restarted. 
+* Most importantly: the GIST algorithm **adds subtle features to the images that weren't there before**. There can be odd flare effects, etc, if something bright is found at a tile border.  
+
+For these reasons, we employ the GIST seam removal for producing images for talks or publication but we don't analyse using GIST-processsed data. For more information see [Setting up seamless stitching](https://github.com/BaselLaserMouse/StitchIt/wiki/Setting-up-seamless-stitching).
+ 
