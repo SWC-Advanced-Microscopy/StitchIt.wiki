@@ -3,8 +3,7 @@ This page describes in detail how to set it up and run it.
 
 
 1. If you are running the command on a remote server you will probably want to set up a
-persistent session so the analysis does not stop if you disconnect. Use the Unix `screen`
-or `tmux` commands or set up `VNC` or even TeamViewer.
+persistent session so the analysis does not stop if you disconnect. Use the Unix [tmux](https://robots.thoughtbot.com/a-tmux-crash-course) or [screen](https://www.rackaid.com/blog/linux-screen-tutorial-and-how-to/) commands or set up `VNC` or even TeamViewer.
 
 2. Start MATLAB and change to the directory on which the RAID volume is mounted.
 E.g. maybe your RAID volume is on `/mnt/data` and you keep your stuff on `/mnt/data/rupert`.
