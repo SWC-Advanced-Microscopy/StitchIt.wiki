@@ -4,6 +4,10 @@
 <br />
 [INI file configuration](https://github.com/BaselLaserMouse/StitchIt/wiki/Setting-up-the-INI-file) 
 <br />
+[How to...?](https://github.com/BaselLaserMouse/StitchIt/wiki/How-do-I%3F)
+<br />
+[Common errors](https://github.com/BaselLaserMouse/StitchIt/wiki/Errors)
+<br />
 
 Developers:
 <br />
