@@ -9,6 +9,16 @@
 [Common errors](https://github.com/BaselLaserMouse/StitchIt/wiki/Errors)
 <br />
 
+Advanced usage:
+<br />
+[Stitching existing data](https://github.com/BaselLaserMouse/StitchIt/wiki/Stitching-existing-data)
+<br />
+[Post-processing](https://github.com/BaselLaserMouse/StitchIt/wiki/Post-processing)
+<br />
+[Seamless stitching](https://github.com/BaselLaserMouse/StitchIt/wiki/Setting-up-seamless-stitching)
+<br />
+
+
 Developers:
 <br />
 [How to contribute](https://github.com/BaselLaserMouse/StitchIt/wiki/Contributing-code-to-StitchIt)
