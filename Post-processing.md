@@ -15,8 +15,8 @@ Avoid retaining multiple versions of the same stitched stack with slightly diffe
 This is a recipe for creating terabytes of redundant data.
 Re-stitching is cheap, so maintain only the data you need.
 
-<img src="https://github.com/BaselLaserMouse/StitchIt/wiki/images/montageBefore.jpg" width=350px />
-<img src="https://github.com/BaselLaserMouse/StitchIt/wiki/images/montageAfter.jpg" width=350px />
+<img src="https://github.com/BaselLaserMouse/StitchIt/wiki/images/montageBefore.jpg" width=300px />
+<img src="https://github.com/BaselLaserMouse/StitchIt/wiki/images/montageAfter.jpg" width=300px />
 
 ## Fixing tiling artifacts
 Even with perfect tile placement, there will be huge artifacts at tile edges and within single tiles if no corrections are applied. 
