@@ -22,6 +22,7 @@ Stitching is conducted automatically once acquisition completes.
 Stitched datasets that pass quality criteria are stored long-term on a large secure server. 
 The analysis machine and buffer server can only hold a limited number of data sets and are not secure.
 For various uninteresting reasons, `syncAndCrunch` does not directly interact with two TissueVision acquisition machines. 
+<img src="https://github.com/BaselLaserMouse/StitchIt/wiki/images/computer_pipeline.png" />
 
 ### Running syncAndCrunch
 The following is an example of how to start an analysis session in MATLAB. 
