@@ -32,7 +32,19 @@ This determines which imaging system is being used and then calls a system-speci
 tileLoad based on this. 
 If you modify these system-specific files (e.g. to fix bugs or add features) you will usually have to run
 clear classes before your changes come into effect.
+The idea behind this system is that it avoids the need to litter functions with constructs like this:
+```
+switch determineStitchItSystemType
 
-### See the user manual
-The information in the [user manual](http://mouse.vision/st_manual_161122.pdf) is slowly migrating here. 
-But you still need to check out the manual. 
+    case 'TissueCyte'
+        % Do TissueCyte stuff
+
+    case 'BakingTray'
+        % Do BakingTray stuff
+
+    case 'Z_SlideScanner'
+        % Do Zeiss slide-scanner stuff
+
+end
+```
+Try to avoid the above where possible, use the system classes and function stub system instead.
