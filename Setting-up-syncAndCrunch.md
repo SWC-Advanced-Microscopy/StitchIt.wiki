@@ -49,7 +49,7 @@ Once acquisition is complete (all sections have been acquired) the data are auto
 Should you need to force it to stop (e.g. you finished the acquisition early) then do one of the following:
 
 * Create a file called ‘FINISHED’ in `localDir` or `serverDir` and `syncAndCrunch` will notice it and start stitching.
-* Quit with `ctrl+c` and enter the stitching commands manually.
+* Quit with `ctrl+c` and [enter the stitching commands manually](https://github.com/BaselLaserMouse/StitchIt/wiki/Stitching-existing-data).
 
 `syncAndCrunch` assembles stitched images at the end of acquisition because it uses all available tiles to calculate the grand average images used for illumination correction. 
 Stitched data are stored as one tiff per optical section in a directory called `stitchedImages_100`. 
