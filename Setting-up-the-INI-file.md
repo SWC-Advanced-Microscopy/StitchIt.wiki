@@ -1,5 +1,17 @@
 *StitchIt* uses an INI file to configure various parameters such as the hardware used to [acquire the data](https://github.com/BaselLaserMouse/StitchIt/wiki/The-acquisition-scenario), the location of your web sever for sending preview images during acquisition, etc.
 Before using *StitchIt* you will need to create and edit the INI file.
+INI files are composed of keys and values and divided into sections:
+
+```
+[section]
+key_A = value
+key_B = value
+
+[another section]
+key_A = value
+key_B = value
+```
+
 
 ### Creating the INI file
 - The INI file should be located somewhere in your [MATLAB path](https://www.mathworks.com/help/matlab/matlab_env/what-is-the-matlab-search-path.html) that you have write access. 
