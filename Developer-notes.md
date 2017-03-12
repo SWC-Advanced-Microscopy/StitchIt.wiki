@@ -26,10 +26,9 @@ The INI file reader, `readStitchItINI`, reads both the user's INI file and the d
 
 ### Stub functions and working with different microscopes
 *StitchIt* is designed to be able to cope with different microscope systems. 
-As a result, certain functions are abstract. e.g. if you run `tileLoad`, a stub function in code/utils
-is run. 
+As a result, certain functions are abstract. e.g. if you run `tileLoad`, a stub function in code/SystemFunctionStubs is run. 
 This determines which imaging system is being used and then calls a system-specific version of
-tileLoad based on this. 
+`tileLoad` based on this. 
 If you modify these system-specific files (e.g. to fix bugs or add features) you will usually have to run
 clear classes before your changes come into effect.
 The idea behind this system is that it avoids the need to litter functions with constructs like this:
@@ -48,3 +47,6 @@ switch determineStitchItSystemType
 end
 ```
 Try to avoid the above where possible, use the system classes and function stub system instead.
+For an example of how the system works see the [directoryBaseName](https://github.com/BaselLaserMouse/StitchIt/blob/master/code/SystemFunctionStubs/directoryBaseName.m) stub function. 
+This uses [returnSystemSpecificClass](https://github.com/BaselLaserMouse/StitchIt/blob/master/code/SystemClasses/returnSystemSpecificClass.m) to identify which acquisition system is being used and return correct class:
+Either the BakingTray [directoryBaseName](https://github.com/BaselLaserMouse/StitchIt/blob/master/code/SystemClasses/%40bakingtray/directoryBaseName.m) or the TissueCyte [directoryBaseName](https://github.com/BaselLaserMouse/StitchIt/blob/master/code/SystemClasses/%40tissuecyte/directoryBaseName.m). This process is transparent to the user. If they type `help directoryBaseName` they see the doc text from the stub function. 
