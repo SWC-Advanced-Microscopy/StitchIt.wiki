@@ -14,7 +14,7 @@ The correction is implemented with `correctZilluminationInDirectory`, which has 
 Avoid retaining multiple versions of the same stitched stack with slightly different corrections in place. 
 This is a recipe for creating terabytes of redundant data.
 Re-stitching is cheap, so maintain only the data you need.
-
+Bellow show the before and after effects of z-illumination correct. 
 <img src="https://github.com/BaselLaserMouse/StitchIt/wiki/images/montageBefore.jpg" width=300px />
 <img src="https://github.com/BaselLaserMouse/StitchIt/wiki/images/montageAfter.jpg" width=300px />
 
