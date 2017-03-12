@@ -20,3 +20,5 @@ The user will most likely choose between 1 μm/pixel images or 0.5 μm/pixel ima
 Using the higher resolution doubles the acquisition time compared to the former and quadruples data size. 
 The time required for many analyses will likely also scale with the data size. 
 It is therefore important to take images at the minimum resolution required to adequately answer the question.
+
+<img src="https://github.com/BaselLaserMouse/StitchIt/wiki/images/timeAndSizeGraphs.png" />
