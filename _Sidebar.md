@@ -13,4 +13,4 @@ Developers:
 <br />
 [How to contribute](https://github.com/BaselLaserMouse/StitchIt/wiki/Contributing-code-to-StitchIt)
 <br />
-[developer notes](https://github.com/BaselLaserMouse/StitchIt/wiki/Developer-notes)
+[Developer notes](https://github.com/BaselLaserMouse/StitchIt/wiki/Developer-notes)
