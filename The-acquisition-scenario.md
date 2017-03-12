@@ -24,5 +24,5 @@ It is therefore important to take images at the minimum resolution required to a
 The image below shows the effect of increasing *z* resolution on acquisition time (left) and data size (right). 
 Red lines are 0.5 μm/pixel and black lines 1 μm/pixel.
 Image parameters are 16 by 10 tiles over a depth of 10 mm, which is typical for a full brain. 
-The resolution we image at currently is shown by the black circle.
+The resolution we often image at is shown by the black circle.
 <img src="https://github.com/BaselLaserMouse/StitchIt/wiki/images/timeAndSizeGraphs.png" />
