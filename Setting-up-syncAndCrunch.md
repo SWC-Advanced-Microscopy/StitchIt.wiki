@@ -31,20 +31,23 @@ This is very useful, since you can attach to the session remotely over the comma
 ```
 localDir = '/mnt/myLocalData'; %Data will be sent here
 serverDir = '/mnt/buffer/Data/myData/PFY_0123'; %Path to data on server
-syncAndCrunch(localDir, serverDir,1:3,1:3,0,1)
+syncAndCrunch(localDir, serverDir,2,1:4,0,1)
 ```
 
 
 Briefly, the above command initiates a cycle that alternates between copying data from
 the buffer server to the local disk on the analysis machine, processing those data, and displaying a preview of the last completed section to the web. 
-In the above command, the two `1:3` arguments instruct the analysis to run the bidirectional scanning correction
-and illumination correction on all three channels.  
-The `0` tells it not delete channel 3 (which we sometimes do, since there is no option in TissueVision's software to select which channels to acquire). 
+In the above command, the `2` instructs the function to run the bidirectional scanning correction on channel two only. The `1:4` conducts the illumination correction on channels one through four. 
+The `0` tells it not delete channel 3 (which we sometimes do with TissueVision's Orchestrator-Vivace software, since this has no option to select which channels to acquire). 
 The final argument tells the function to make preview images based on channel 1. 
 Once acquisition is complete (all sections have been acquired) the data are automatically stitched. 
-You can force stitching early by creating a file called ‘FINISHED’ in `localDir` or `serverDir`. 
-Alternatively, quit with `ctrl+c` and stitch manually.
-Note: `syncAndCrunch` assembles stitched images at the end of acquisition because it uses all available tiles to calculate the grand average images used for illumination correction. 
+
+Should you need to force it to stop (e.g. you finished the acquisition early) then do one of the following:
+
+* Create a file called ‘FINISHED’ in `localDir` or `serverDir` and `syncAndCrunch` will notice it and start stitching.
+* Quit with `ctrl+c` and enter the stitching commands manually.
+
+`syncAndCrunch` assembles stitched images at the end of acquisition because it uses all available tiles to calculate the grand average images used for illumination correction. 
 Stitched data are stored as one tiff per optical section in a directory called `stitchedImages_100`. 
 Data from each channel are stored in separate sub-directories. See [here](https://github.com/BaselLaserMouse/StitchIt/wiki/syncAndCrunch-walk-through) for a more detailed walk-through of the process.
 
