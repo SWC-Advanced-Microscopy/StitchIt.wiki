@@ -1,4 +1,4 @@
-*StitchIt* uses an INI file to configure various parameters such as the hardware used to acquire the data, the location of your web sever for sending preview images during acquisition, etc.
+*StitchIt* uses an INI file to configure various parameters such as the hardware used to [acquire the data](https://github.com/BaselLaserMouse/StitchIt/wiki/The-acquisition-scenario), the location of your web sever for sending preview images during acquisition, etc.
 Before using *StitchIt* you will need to create and edit the INI file.
 
 ### Creating the INI file
