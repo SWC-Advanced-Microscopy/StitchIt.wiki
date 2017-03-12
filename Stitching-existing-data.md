@@ -37,3 +37,5 @@ The above steps is most of what `syncAndCrunch` does too.
 
 In case you're wondering what these various corrections are good for, here's an example of the same section before and after illumination correction by dividing out the average tile.
 <img src="https://github.com/BaselLaserMouse/StitchIt/wiki/images/illumination_correction.jpg" /> 
+As you can see, illumination correction is a big improvement but is not perfect. 
+Want it perfect(ish)? [Post-processing steps to the rescue!](https://github.com/BaselLaserMouse/StitchIt/wiki/Post-processing)
