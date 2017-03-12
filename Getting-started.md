@@ -1,1 +1,3 @@
 To set up *StitchIt* for the first time you will need to [Install](https://github.com/BaselLaserMouse/StitchIt/wiki/Installation) it and then [configure the INI file](https://github.com/BaselLaserMouse/StitchIt/wiki/Setting-up-the-INI-file) for your system. 
+
+Once this is done, you will likely want to [set up syncAndCrunch](https://github.com/BaselLaserMouse/StitchIt/wiki/Setting-up-syncAndCrunch) which is the tool for processing data during acquisition. There is also a [more detailed walk-through](https://github.com/BaselLaserMouse/StitchIt/wiki/syncAndCrunch-walk-through) for using that function.
