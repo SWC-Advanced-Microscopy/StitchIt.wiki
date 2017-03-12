@@ -62,6 +62,7 @@ In the same manner as for *StitchIt*, clone and add to your path [YAML MATLAB](h
 Note that neither of these projects has a `code` directory. 
 In the `pathtool` GUI just add the single project directory and don't add subfolders (as shown above). 
 If you add subfolders MATLAB will add the hidden `.git` directory and all its many subfolders.    
+Once everything is installed, move on to [setting up the INI file](https://github.com/BaselLaserMouse/StitchIt/wiki/Setting-up-the-INI-file).
 
 ## Problems?
 *StitchIt* should have no other dependencies. 
