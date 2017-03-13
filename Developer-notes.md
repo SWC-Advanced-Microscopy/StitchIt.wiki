@@ -12,7 +12,7 @@ sampleDir/rawData/chanN/...
 
 The key principle of *StitchIt* is that the raw data are left untouched but are loaded using the `tileLoad` function which is able to apply corrections and transformations on the fly. The sequence of operations that produces stitched images is as follows:
 
-* `generateTileIndex` determines the location of each tile in the final 3-D stack. 
+* `generateTileIndex` determines the location of each tile in the final 3-D stack. This step is [especially important for TissueVision data](https://github.com/BaselLaserMouse/StitchIt/wiki/Generating-the-tile-index).  
 * `preProcessTiles` calculates things such as the average tile for background image subtraction and other statistics. An average image is calculated for each section, optical section, channel, and odd/even row in the tile pattern (these latter can be optionally averaged together). Calculating the average on a per-section basis allows the process to be conducted incrementally during acquisition at the expense of a small increase in the size of the raw data directory. 
 * `collateAverageImages` produces grand average images over all sections and saves these. 
 * The `tileLoad` function can be used to load individual tiles or all tiles from a single optical plane. 
