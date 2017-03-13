@@ -28,6 +28,7 @@ syncAndCrunch(L,S,2,1:3,0,1)
 
 You will want to enter the correct parameters for you data. 
 The above command pre-processes the data by building comb-correction coefficients for channel 2 only, illumination correction for all three channels, and plotting channel 1 on the web.
+(**Note:** we suggest [not using the bidirectional scan (comb) correction at present](https://github.com/BaselLaserMouse/StitchIt/wiki/Tile-pre-processing))
 Read the help for the command if it's not clear why it does that. 
 Note that one of the options will delete the third channel from the server without confirmation!
 You should now see stuff scrolling down the screen and it should appear to be doing things. 
