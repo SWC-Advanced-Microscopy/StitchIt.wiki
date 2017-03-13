@@ -41,7 +41,9 @@ syncAndCrunch(localDir, serverDir,2,1:4,0,1)
 
 Briefly, the above command initiates a cycle that alternates between copying data from
 the buffer server to the local disk on the analysis machine, processing those data, and displaying a preview of the last completed section to the web. 
-In the above command, the `2` instructs the function to run the bidirectional scanning correction on channel two only. The `1:4` conducts the illumination correction on channels one through four. 
+In the above command, the `2` instructs the function to run the bidirectional scanning correction on channel two only. 
+(**Note:** we suggest [not using the bidirectional scan correction at present](https://github.com/BaselLaserMouse/StitchIt/wiki/Tile-pre-processing))
+The `1:4` conducts the illumination correction on channels one through four. 
 The `0` tells it not delete channel 3 (which we sometimes do with TissueVision's Orchestrator-Vivace software, since this has no option to select which channels to acquire). 
 The final argument tells the function to make preview images based on channel 1. 
 Once acquisition is complete (all sections have been acquired) the data are automatically stitched. 
