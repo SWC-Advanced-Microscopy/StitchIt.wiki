@@ -34,3 +34,5 @@ Once this step has been completed it is immediately possible to look at a stitch
 Use the `peekSection` command to do this. 
 This command produces a rough and ready impression of what the data look like. 
 This should be quick: under 10 seconds for a typical brain slice at 1μm per pixel.
+
+Note that along with the tile index, a `tileStats.mat` file is produced that logs the mean intensity of each tile. 
