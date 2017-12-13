@@ -15,11 +15,13 @@ EXP_ROOT_DIR/
         tileIndex
      
      stitchitPreProcessingFiles
-
-        tileStats_ch2.mat  tileStats_ch3.mat  tileStats_ch4.mat
+           tileStats_ch2.mat  
+           tileStats_ch3.mat
+           tileStats_ch4.mat
            averages/
              1/
              2/
+
    stitchedImages_100/
      1/
       section_001_01.tif
