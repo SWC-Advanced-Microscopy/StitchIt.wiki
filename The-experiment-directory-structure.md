@@ -13,7 +13,10 @@ EXP_ROOT_DIR/
         [etc]
         Mosaic_Sample_I-0001.txt
         tileIndex
-        tileStats
+     
+     stitchitPreProcessingFiles
+
+        tileStats_ch2.mat  tileStats_ch3.mat  tileStats_ch4.mat
            averages/
              1/
              2/
