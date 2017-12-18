@@ -34,3 +34,6 @@ This is an option in the `stitchSection` command that produces chessboard-like R
 Here the ID of each tile is printed on the image and overlapping regions are shown in yellow. 
 
 <img src="https://github.com/BaselLaserMouse/StitchIt/wiki/images/chess_full.jpg" />
+
+# Correct changing illumination with optical plane?
+Use <a href="https://github.com/BaselLaserMouse/StitchIt/blob/master/code/artifactCorrection/correctZilluminationInDirectory.m">correctZilluminationInDirectory</a>.
