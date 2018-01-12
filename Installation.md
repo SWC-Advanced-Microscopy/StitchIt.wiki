@@ -4,8 +4,9 @@ You will need a relatively powerful desktop machine.
 The pipeline is mainly IO-bound and won't need ridiculous quantities of RAM or unusual numbers of cores.
 The following will work just fine:
 - **CPU**: i7-3930K, i7-5960X, or i7-4820 or similar.
-- **RAM**: 32 GB is sufficient for 1 micron per pixel data sets and 64 GB will be adequate for 0.5 micron per pixel sets. These numbers are generous and assume 200 tiles per plane.
-- **Storage**: We run with four platter drives using btrfs (software) RAID. 
+- **RAM**: 32 GB is sufficient for 1 micron per pixel data sets and 64 GB will be adequate for 0.5 micron per pixel sets. These numbers are generous and assume 200 tiles per plane. Use more RAM if multiple people are likely to be using the machine at once. 
+- We use X99 motherboards which will take 128 GB of RAM.
+- **Storage**: We run with at least four platter drives using btrfs (software) RAID. 8 TB total local storage is generally adequate for us. You might want more. 
 SSDs are expensive and *not* necessary since stitching will be an order of magnitude faster than acquisition with the above setup.
 
 We have had good results running with Ubuntu 14.04 and 16.04. 
