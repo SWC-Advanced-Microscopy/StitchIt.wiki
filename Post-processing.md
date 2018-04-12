@@ -6,8 +6,10 @@ As such, these steps are optional and in-house we rarely conduct them.
 
 
 ## Correcting Z-illumination artifacts
-Although we can increase laser power with depth when taking multiple optical sections per physical section, the compensation is never perfect.  
-Furthermore, since different regions of an organ can scatter light to different degrees and have different densities, no single laser power correction will work over a whole organ. 
+Although we can increase laser power with depth when taking multiple optical sections per physical section, the compensation can never be perfect. 
+This is because different regions of an organ have different densities and so scatter light to different degrees.
+No single laser power correction will work over a whole organ. 
+For example, in brain tissue a reasonable correction for the white matter will be insufficient for the grey matter.  
 Thus, we can do a local correction for changing illumination with depth. 
 This works well but fails in areas where there is a very large drop in intensity or when the imaging plane is far below the surface.
 The correction is implemented with `correctZilluminationInDirectory`, which has the option of either replacing the original stitched data or placing the corrected sections in a new directory, allowing for comparison with the originals.
@@ -15,6 +17,7 @@ Avoid retaining multiple versions of the same stitched stack with slightly diffe
 This is a recipe for creating terabytes of redundant data.
 Re-stitching is cheap, so maintain only the data you need.
 Bellow show the before and after effects of z-illumination correct. 
+
 <img src="https://github.com/BaselLaserMouse/StitchIt/wiki/images/montageBefore.jpg" width=300px />
 <img src="https://github.com/BaselLaserMouse/StitchIt/wiki/images/montageAfter.jpg" width=300px />
 
