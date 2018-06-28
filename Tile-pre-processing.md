@@ -24,9 +24,6 @@ Coefficients are calculated for each tile by `calcPhaseDelayShifts` by breaking 
 The artifact is the same across channels, so we can store one set of coefficients for each x, y, z position. 
 Whilst the "comb"/bidirectional artifact is improved, the improvement isn't universal and so we don't normally apply this correction. 
 Knowing the location of the bands in which the acquisition software partitions the images would help, but we do not have access to this information and have not attempted to figure it out from the raw data.
-This routine hasn't been tested on non-TissueVision data. It is suggested not to run it on these data.
-
-
-
-
+This routine hasn't been tested on non-TissueVision data. 
+It is suggested not to run it on these data.
 Although the above pre-processing is time consuming, we can carry it out as the data come in with the `syncAndCrunch` command.
