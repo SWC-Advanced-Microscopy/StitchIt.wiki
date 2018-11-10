@@ -30,7 +30,7 @@ See `help tileLoad`
 
 # Interogate stitching accuracy?
 An effective way of exploring tile placement accuracy is to use "chessboard stitching". 
-This is an option in the `stitchSection` command that produces chessboard-like RGB images. 
+This is an option in the `stitchSection` command (`chessboard`) that produces chessboard-like RGB images. 
 Here the ID of each tile is printed on the image and overlapping regions are shown in yellow. 
 
 <img src="https://github.com/BaselLaserMouse/StitchIt/wiki/images/chess_full.jpg" />
