@@ -59,12 +59,11 @@ function startup
 ```
 
 ## Installing dependencies
-In the same manner as for *StitchIt*, clone and add to your path [YAML MATLAB](https://github.com/raacampbell/yamlmatlab) and, optionally, [Slack MATLAB](https://github.com/DylanMuir/SlackMatlab) if you wish to send Slack progress messages during data acquisition. 
-Note that neither of these projects has a `code` directory. 
+In the same manner as for *StitchIt*, clone and add to your path [Slack MATLAB](https://github.com/DylanMuir/SlackMatlab) if you wish to send Slack progress messages during data acquisition. 
 In the `pathtool` GUI just add the single project directory and don't add subfolders (as shown above). 
 If you add subfolders MATLAB will add the hidden `.git` directory and all its many subfolders.    
 Once everything is installed, move on to [setting up the INI file](https://github.com/BaselLaserMouse/StitchIt/wiki/Setting-up-the-INI-file).
-You will also need [matlab_elastix](https://github.com/raacampbell/matlab_elastix) to save downsampled MHD files.
+
 
 ## Problems?
 *StitchIt* should have no other dependencies. 
