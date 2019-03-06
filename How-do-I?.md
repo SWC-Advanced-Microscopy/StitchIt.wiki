@@ -5,10 +5,21 @@
 - Make a local INI file in the current directory: `makeLocalStitchItConf`
 - To edit the INI file from the command line you can do: `StitchItSetConfigValue('doPhaseCorrection',1)` and you can confirm it worked by doing: `showStitchItConf` and checking that the value is now 1
 
+# How do I pre-process the data?
+To pre-process all data from channels 1 to 3 run:
+```
+preProcessTiles([],'illumChans',1:3)
+```
+This will calculate average tiles for each section as well as various stats that can be of use later. 
+Once that's finished run:
+```
+collateAverageImages
+```
+That will build grand average tiles used for illumination correction of stitched images.
 
 
 # How do I stitch sub-sets of the data?
-Example:
+Assuming the data have been pre-processed run:
 ```matlab
 >> cd /mnt/myLocalTVdata/mySample
 
@@ -20,6 +31,9 @@ stitchSection([34,3],1)
 
 %Stitch all from channel 2 and save original size and 25% size:
 stitchSection([],2,[25,100]) 
+
+% Stitch all channels:
+stitchAllChannels
 ```
 
 # How do I load individual tiles?
