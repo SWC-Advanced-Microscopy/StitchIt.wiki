@@ -1,10 +1,3 @@
-# How do I interact with the INI file?
-- To see which INI file is being used: `which('stitchitConf.ini')`
-- Return the INI file as a MATLAB structure: `myINI=readStitchItINI`
-- Print all keys to screen (includes duplicate keys): `stitchItINIkeys`
-- Make a local INI file in the current directory: `makeLocalStitchItConf`
-- To edit the INI file from the command line you can do: `StitchItSetConfigValue('doPhaseCorrection',1)` and you can confirm it worked by doing: `showStitchItConf` and checking that the value is now 1
-
 # How do I pre-process the data?
 To pre-process all data from channels 1 to 3 run:
 ```
@@ -42,7 +35,7 @@ the `tileLoad` function. This function can also be used to load all tiles from o
 See `help tileLoad`
 
 
-# Interogate stitching accuracy?
+# Interrogate stitching accuracy?
 An effective way of exploring tile placement accuracy is to use "chessboard stitching". 
 This is an option in the `stitchSection` command (`chessboard`) that produces chessboard-like RGB images. 
 Here the ID of each tile is printed on the image and overlapping regions are shown in yellow. 
@@ -51,3 +44,10 @@ Here the ID of each tile is printed on the image and overlapping regions are sho
 
 # Correct changing illumination with optical plane?
 Use <a href="https://github.com/BaselLaserMouse/StitchIt/blob/master/code/artifactCorrection/correctZilluminationInDirectory.m">correctZilluminationInDirectory</a>.
+
+# How do I interact with the INI file?
+- To see which INI file is being used: `which('stitchitConf.ini')`
+- Return the INI file as a MATLAB structure: `myINI=readStitchItINI`
+- Print all keys to screen (includes duplicate keys): `stitchItINIkeys`
+- Make a local INI file in the current directory: `makeLocalStitchItConf`
+- To edit the INI file from the command line you can do: `StitchItSetConfigValue('doPhaseCorrection',1)` and you can confirm it worked by doing: `showStitchItConf` and checking that the value is now 1
