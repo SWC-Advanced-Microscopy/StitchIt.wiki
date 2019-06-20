@@ -20,10 +20,16 @@ Assuming the data have been pre-processed run:
 stitchSection([],1) 
 
 %Stitch physical section 34, optical section 3 from chan 1:
-stitchSection([34,3],1) 
+stitchSection([34,3],1)
+
+%Same thing but stitch the first three channels
+for ii=1:3
+  stitchSection([34,3],ii)
+end
+
 
 %Stitch all from channel 2 and save original size and 25% size:
-stitchSection([],2,[25,100]) 
+stitchSection([34,5], 1, 'stitchedSize', [100,25]) 
 
 % Stitch all channels:
 stitchAllChannels
