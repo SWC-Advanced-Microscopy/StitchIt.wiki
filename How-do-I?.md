@@ -42,11 +42,22 @@ See `help tileLoad`
 
 
 # Interrogate stitching accuracy?
-An effective way of exploring tile placement accuracy is to use "chessboard stitching". 
+You may notice that something is not right with your stitching
+accuracy if you see doubled features such as this:
+<img src="https://github.com/BaselLaserMouse/StitchIt/wiki/images/doubled_cell.jpg" />
+
+An effective way of further exploring tile placement accuracy is to use "chessboard stitching". 
 This is an option in the `stitchSection` command (`chessboard`) that produces chessboard-like RGB images. 
 Here the ID of each tile is printed on the image and overlapping regions are shown in yellow. 
 
 <img src="https://github.com/BaselLaserMouse/StitchIt/wiki/images/chess_full.jpg" />
+
+If you are using BakingTray, you can [tweak slightly the Voxel Size
+parameters in the recipe
+file](https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Fine-tuning-positioning-accuracy)
+until you get better results.
+If you continually need to do this, then the BakingTray settings file
+itself ought to be updated with these new stitching parameters. 
 
 # Correct changing illumination with optical plane?
 Use <a href="https://github.com/BaselLaserMouse/StitchIt/blob/master/code/artifactCorrection/correctZilluminationInDirectory.m">correctZilluminationInDirectory</a>.
