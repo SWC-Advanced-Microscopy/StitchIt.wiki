@@ -44,6 +44,7 @@ See `help tileLoad`
 # Interrogate stitching accuracy?
 You may notice that something is not right with your stitching
 accuracy if you see doubled features such as this:
+
 <img src="https://github.com/BaselLaserMouse/StitchIt/wiki/images/doubled_cell.jpg" />
 
 An effective way of further exploring tile placement accuracy is to use "chessboard stitching". 
