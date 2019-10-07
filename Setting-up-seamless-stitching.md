@@ -1,4 +1,4 @@
-<img src="https://github.com/BaselLaserMouse/StitchIt/wiki/images/gist.jpg" /> 
+<img src="https://github.com/SainsburyWellcomeCentre/StitchIt/wiki/images/gist.jpg" /> 
 
 ## Hardware requirements
 The GIST algorithm will run best on a machine with many cores if it is to complete in a reasonable time.

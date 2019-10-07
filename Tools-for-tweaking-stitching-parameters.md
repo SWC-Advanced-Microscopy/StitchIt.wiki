@@ -26,5 +26,10 @@ They work roughly like this:
 >> exploreChessBoard(IM,2000)
 ```
 
+The above can be used to generate comparisons like this:
+<img src="https://github.com/SainsburyWellcomeCentre/StitchIt/wiki/images/compare_chessboard.png" /> 
+Right is before and left is after tweaking. 
+
+
 ## Also see
 - https://github.com/SainsburyWellcomeCentre/BakingTray/wiki/Fine-tuning-positioning-accuracy 
