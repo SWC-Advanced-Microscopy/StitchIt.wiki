@@ -14,9 +14,11 @@ They work roughly like this:
 >> exploreChessBoard(IM) % (mouse wheel zooms, right-drag to pan )
 >> exploreChessBoard(IM,2000) %Again but with a new threshold 
 
-% Say we want to rotate the tiles by -0.4 degrees and compare that with the original stitching:
+% Say we want to rotate the tiles by -0.4 degrees and compare 
+% that with the original stitching:
 >> IM(2) = IM;
->> IM(2).params.affineMat = affineMatGen('rot', -0.4); %This function is in BakingTray
+% affineMatGen is in BakingTray
+>> IM(2).params.affineMat = affineMatGen('rot', -0.4);
 >> IM(2) = chessboardStitch([3,1],1,IM(2)); %To use new parameters
 
 
