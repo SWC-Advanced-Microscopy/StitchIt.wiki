@@ -19,7 +19,15 @@ S = ’/mnt/acqMachine/Data/Sample_0123’;
 (obviously substituting this with your own data directory).
 
 
-7. Now you can run `syncAndCrunch`. e.g.
+7. Now you can run `syncAndCrunch`. In one of these ways:
+
+```
+syncAndCrunch('MICROSCOPE_NAME')
+```
+Where `MICROSCOPE_NAME` is the name of your microscope (e.g. `brainsaw`, `organator`, ... whatever). 
+The `syncAndCrunch` command looks for files coming from this system. 
+
+You can also run:
 ```
 syncAndCrunch(S,2)
 ```
