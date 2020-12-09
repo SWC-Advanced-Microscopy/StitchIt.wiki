@@ -8,6 +8,8 @@
 <br />
 [Common errors](https://github.com/BaselLaserMouse/StitchIt/wiki/Errors)
 <br />
+[Linux shell intro](https://github.com/SainsburyWellcomeCentre/StitchIt/wiki/Useful-Linux-commands)
+<br />
 
 Advanced usage:
 <br />
