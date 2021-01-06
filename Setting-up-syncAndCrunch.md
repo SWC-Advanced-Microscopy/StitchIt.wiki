@@ -13,18 +13,12 @@ instability, too much or too little laser power, incorrect PMT gain, air bubbles
 
 ### Setting up to analyse during acquisition
 
-Data are streamed directly from the acquisition machine to a server.
-In our setup the buffer server acts as a storage location only and does not have compute power. 
-The `syncAndCrunch` function running on the analysis machine periodically pulls data off
-the buffer server for pre-processing. 
+Data are streamed directly from the acquisition machine to an analysis PC.
+The `syncAndCrunch` function running on the analysis machine periodically pulls data off the acquisition PC for pre-processing. 
 Stitching is conducted automatically once acquisition completes. 
 Stitched datasets that pass quality criteria are stored long-term on a large secure server. 
-The analysis machine and buffer server can only hold a limited number of data sets and are not secure.
-For various uninteresting reasons, `syncAndCrunch` does not directly interact with the acquisition machine. 
+The analysis machine can only holds a limited number of data sets and are not secure.
 
-<p>
-<img src="https://github.com/BaselLaserMouse/StitchIt/wiki/images/computer_pipeline.png" />
-</p>
 
 ### Running syncAndCrunch
 The following is an example of how to start an analysis session in MATLAB. 
@@ -32,15 +26,12 @@ We recommend running this on a terminal using [tmux](https://robots.thoughtbot.c
 This is very useful, since you can attach to the session remotely over the command line.
 
 ```
-serverDir = '/mnt/buffer/Data/myData/PFY_0123'; %Path to data on server
-syncAndCrunch(serverDir,2)
+syncAndCrunch('AcqSystemName')
 ```
 
-
-Briefly, the above command initiates a cycle that alternates between copying data from
-the buffer server to the local disk on the analysis machine, processing those data, and displaying a preview of the last completed section from channel 2 to the web. 
-In the above command, the `2` instructs the function to run the bidirectional scanning correction on channel two only. 
-Once acquisition is complete (all sections have been acquired) the data are automatically stitched. 
+The above command initiates a cycle that alternates between copying data from
+the buffer server to the local disk on the analysis machine, processing those data, and displaying a preview of the last completed section to the web. 
+`syncAndCrunch` searches for a currently running acquisition and works on that. 
 
 Should you need to force it to stop (e.g. you finished the acquisition early) then do one of the following:
 
@@ -49,9 +40,9 @@ Should you need to force it to stop (e.g. you finished the acquisition early) th
 
 `syncAndCrunch` assembles stitched images at the end of acquisition because it uses all available tiles to calculate the grand average images used for illumination correction. 
 Stitched data are stored as one tiff per optical section in a directory called `stitchedImages_100`. 
-Data from each channel are stored in separate sub-directories. See [here](https://github.com/BaselLaserMouse/StitchIt/wiki/syncAndCrunch-walk-through) for a more detailed walk-through of the process.
+Data from each channel are stored in separate sub-directories. See [here](https://github.com/SainsburyWellcomeCentre/StitchIt/wiki/syncAndCrunch-walk-through) for a more detailed walk-through of the process.
 
 ### Configuring syncAndCrunch
 In addition to the command-line arguments, `syncAndCrunch` (and other *StitchIt* functions) reads settings from an INI file (e.g. define the webserver to which preview images are kept). 
-[You should set up the INI file for your system](https://github.com/BaselLaserMouse/StitchIt/wiki/Setting-up-the-INI-file) before attempting to use `syncAndCrunch`. 
+[You should set up the INI file for your system](https://github.com/SainsburyWellcomeCentre/StitchIt/wiki/Setting-up-the-INI-file) before attempting to use `syncAndCrunch`. 
 Make sure you set up a valid `landingDir`, which is where the data will be sent on your analysis machine. 
