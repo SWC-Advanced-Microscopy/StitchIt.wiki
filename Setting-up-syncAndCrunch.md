@@ -1,10 +1,9 @@
-A typical data set might consist of about a quarter of a million TIFFs per
-channel (for the TissueCyte). 
+A typical data set consists of tens of thousands of TIFFs. 
 The goal of *StitchIt* is to assemble (stitch) these small tiles into planes, such that each channel of each optical section is stored in a single large TIFF image. 
 Once the data have been stitched, *StitchIt* offers further tools to correct for artifacts and facilitate
 subsequent analyses.
 
-Serial 2-photon tomography systems have good resolution but the acquisition session might last anywhere from a few hours to a few days for galvo-based systems.
+Serial 2-photon tomography systems have good resolution but the acquisition session might last anywhere from a few hours, to a few days for galvo-based systems.
 *StitchIt* has a tool called *syncAndCrunch* that pre-processes tiles during acquisition, displays the
 last completed slice on the web, and automatically stitches the data at the conclusion of acquisition.
 This is useful since pre-processing of the images is more time consuming than stitching. 
@@ -14,7 +13,7 @@ instability, too much or too little laser power, incorrect PMT gain, air bubbles
 
 ### Setting up to analyse during acquisition
 
-Data are streamed directly from the acquisition machine (two in the case of the TissueVision 1000) to a server.
+Data are streamed directly from the acquisition machine to a server.
 In our setup the buffer server acts as a storage location only and does not have compute power. 
 The `syncAndCrunch` function running on the analysis machine periodically pulls data off
 the buffer server for pre-processing. 
