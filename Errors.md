@@ -1,2 +1,0 @@
-* Obscure errors from the MATLAB TIFF writer usually indicate that your have run out of disk space whilst stitching. 
-* Odd time out errors in workers and failure of `imfinfo` suggests you have run out of both RAM and swap. The quickest solution here is to decrease the number of workers in the parallel pool. 
